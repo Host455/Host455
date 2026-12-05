@@ -19,6 +19,18 @@ My public lab portfolio organizes training and academic work into reproducible c
 
 **Validation:** 13 unit tests passed for the companion Python utilities. The runbooks distinguish recorded observations from reference procedures and synthetic examples. Documentation and demo code were prepared with AI assistance; the original academic application stays private.
 
+### [Linux Health Audit](https://github.com/Host455/linux-health-audit)
+
+Read-only Linux resource health checks and configurable thresholds for normalized load, memory availability and filesystem utilization. The tool supports synthetic JSON snapshots and local Linux collection and produces structured remediation-oriented reports.
+
+**Validation:** 12 automated tests passed; the [example report](https://github.com/Host455/linux-health-audit/blob/main/example_report.json) was generated from synthetic metrics. Live collection was smoke-tested in a separate validation environment. AI-assisted learning project, not a production monitoring deployment.
+
+### [Authentication Log Triage](https://github.com/Host455/auth-log-triage)
+
+Offline SOC learning tool for normalized Windows authentication and Linux SSH events. Sliding-window rules identify repeated failures, success following failures and multi-account failure patterns, with timezone and account-namespace validation.
+
+**Validation:** 16 automated tests passed. The [example report](https://github.com/Host455/auth-log-triage/blob/main/example_report.json) identifies three review-worthy patterns in 12 synthetic events. AI-assisted learning project; findings require analyst review and do not establish compromise.
+
 ### [CTF Challenge Generator — fork](https://github.com/Host455/CTF-generator)
 
 Educational Streamlit CTF app forked from its [upstream project](https://github.com/chithrasagadevan2008-lgtm/CTF-generator). My verified contribution includes its development-container setup; the fork now has corrected setup documentation, safer defaults, dynamic challenge-count handling, and three challenge-data tests. Original authorship remains credited upstream.
