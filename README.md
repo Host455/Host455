@@ -2,27 +2,41 @@
 
 **Cyber Forensics Graduate | IT Infrastructure, System Administration & Security Operations**
 
-I am building my career in IT infrastructure and security, with a B.Sc. in Cyber Forensics Science and three months of technical internship experience at SMEClabs, Kochi. I enjoy working with servers, networks and security monitoring, and documenting what I learn through practical labs.
+I am building my career in IT infrastructure and security, with a B.Sc. in Cyber Forensics Science and three months of technical internship experience at SMEClabs, Kochi. I enjoy troubleshooting servers, networks and security events in hands-on lab environments.
+
+## Featured portfolio
+
+### [IT Infrastructure & Security Operations Labs](https://github.com/Host455/it-infrastructure-labs)
+
+My public lab portfolio organizes training and academic work into reproducible case studies with safe sample data and tested defensive Python utilities.
+
+| Case study | Skills demonstrated |
+| --- | --- |
+| [Windows Server & Active Directory](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md) | AD DS, users/groups, GPO, DNS, domain join troubleshooting |
+| [Linux journal integrity investigation](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/linux-journal-triage.md) | Recorded lab observation, log triage, evidence handling, Python reporting |
+| [Network support runbook](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/network-support.md) | TCP/IP, DNS, DHCP, Wireshark, connectivity troubleshooting |
+| [Splunk SIEM & HIDS](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/soc-hids-lab.md) | SPL, suspicious login triage, SHA-256 file integrity verification |
+
+**Validation:** 13 unit tests passed for the companion Python utilities. The runbooks distinguish recorded observations from reference procedures and synthetic examples. Documentation and demo code were prepared with AI assistance; the original academic application stays private.
+
+### [CTF Challenge Generator — fork](https://github.com/Host455/CTF-generator)
+
+Educational Streamlit CTF app forked from its [upstream project](https://github.com/chithrasagadevan2008-lgtm/CTF-generator). My verified contribution includes its development-container setup; the fork now has corrected setup documentation, safer defaults, dynamic challenge-count handling, and three challenge-data tests. Original authorship remains credited upstream.
+
+### Learning archive
+
+[Day 1 — Kali, Git and Python setup](https://github.com/Host455/phase1-month1) · [Day 2 — Linux files and permissions reference exercise](https://github.com/Host455/day-2lab)
 
 ## Technical focus
 
 | Area | Skills & tools |
 | --- | --- |
-| Windows infrastructure | Windows Server, Active Directory (AD DS), user and group management, Group Policy, DNS, DHCP |
-| Linux administration | Linux CLI, permissions, users and groups, services, logs, SSH, troubleshooting |
-| Networking | TCP/IP, subnetting, VLANs, routing and switching, DNS, Wireshark |
+| Windows infrastructure | Windows Server, Active Directory (AD DS), user/group management, GPO, DNS, DHCP |
+| Linux administration | Linux CLI, permissions, services, logs, SSH, troubleshooting |
+| Networking | TCP/IP, subnetting, VLANs, routing and switching, Wireshark |
 | Virtualization & containers | VMware Workstation, Docker |
 | Security operations | Splunk, SIEM fundamentals, log analysis, Nmap, vulnerability assessment |
 | Scripting | Python, Bash, SQL fundamentals |
-
-## Selected hands-on learning and projects
-
-- **Windows Server & Active Directory lab:** Practised domain administration, user accounts, groups, Group Policy, DNS and DHCP in a virtualized environment.
-- **Linux administration lab:** Practised user management, file permissions, services, log analysis and troubleshooting.
-- **Host-Based Intrusion Detection System (academic project):** Explored system log analysis and file integrity monitoring using hashing.
-- **Splunk SIEM lab:** Practised searching and analyzing DNS, DHCP and HTTP events and security-related logs.
-
-These are academic projects and authorized learning labs, not production infrastructure deployments. I am building out their documentation as part of this portfolio.
 
 ## Education & professional training
 
@@ -37,3 +51,5 @@ These are academic projects and authorized learning labs, not production infrast
 Open to junior System Administrator, Linux Administrator, IT Infrastructure Support, IT Support, NOC and SOC L1 opportunities in Kerala, India.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/jilsroy)
+
+All security learning and examples are limited to authorized lab environments.
