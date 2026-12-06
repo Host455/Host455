@@ -1,10 +1,46 @@
-# Hi, I'm Jils Roy 👋
+<p align="center">
+  <img src="profile-assets/banner.gif" width="100%" alt="Jils Roy — systems, networks and security. Cyber Forensics graduate. Original animated server and network illustration." />
+</p>
+<p align="center">
+  <img src="profile-assets/typing.gif" width="100%" alt="Learning Windows Server and Active Directory, building Linux and network support labs, and exploring SOC and defensive AI automation." />
+</p>
+<p align="center">
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#technical-focus">Technology stack</a> ·
+  <a href="#github-activity">GitHub activity</a> ·
+  <a href="https://www.linkedin.com/in/jilsroy">LinkedIn</a>
+</p>
 
-**Cyber Forensics Graduate | IT Infrastructure, System Administration & Security Operations**
+## About me — operations terminal
 
-I am building my career in IT infrastructure and security, with a B.Sc. in Cyber Forensics Science and three months of technical internship experience at SMEClabs, Kochi. I enjoy troubleshooting servers, networks and security events in hands-on lab environments.
+```text
+jils@lab:~$ whoami
+  Cyber Forensics graduate • SMEClabs technical intern (3 months)
 
-## Featured portfolio
+jils@lab:~$ focus
+  Windows Server / Active Directory / Linux / Networking / SOC
+
+jils@lab:~$ mission
+  Learn by building, troubleshoot with evidence, automate responsibly.
+
+jils@lab:~$ availability
+  Open to entry-level IT infrastructure & security roles in Kerala.
+```
+
+I am building my career in IT infrastructure and security, with a **B.Sc. in Cyber Forensics Science** and three months of technical internship experience at SMEClabs, Kochi. I enjoy troubleshooting servers, networks and security events in hands-on lab environments.
+
+<p align="center"><img src="profile-assets/divider.gif" width="100%" alt="" /></p>
+
+## Featured projects
+
+<p align="center">
+  <a href="https://github.com/Host455/it-infrastructure-labs"><img src="profile-assets/project-infrastructure.png" width="380" alt="IT Infrastructure Labs: Windows, AD, Linux and networking; 29 tests passed." /></a>
+  <a href="https://github.com/Host455/linux-health-audit"><img src="profile-assets/project-linux-health.png" width="380" alt="Linux Health Audit: resource monitoring; 12 tests passed." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Host455/auth-log-triage"><img src="profile-assets/project-auth-triage.png" width="380" alt="Authentication Log Triage: SOC and log analysis; 16 tests passed." /></a>
+  <a href="https://github.com/Host455/CTF-generator"><img src="profile-assets/project-ctf.png" width="380" alt="CTF Generator educational fork, with upstream attribution; 3 tests passed." /></a>
+</p>
 
 ### [IT Infrastructure & Security Operations Labs](https://github.com/Host455/it-infrastructure-labs)
 
@@ -13,23 +49,24 @@ My public lab portfolio organizes training and academic work into reproducible c
 | Case study | Skills demonstrated |
 | --- | --- |
 | [Windows Server & Active Directory](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md) | AD DS, users/groups, GPO, DNS, domain join troubleshooting |
+| [AD account lifecycle review](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/ad-account-audit.md) | Account activity and expiration review, normalized synthetic data, read-only Python reporting |
 | [Linux journal integrity investigation](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/linux-journal-triage.md) | Recorded lab observation, log triage, evidence handling, Python reporting |
 | [Network support runbook](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/network-support.md) | TCP/IP, DNS, DHCP, Wireshark, connectivity troubleshooting |
 | [Splunk SIEM & HIDS](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/soc-hids-lab.md) | SPL, suspicious login triage, SHA-256 file integrity verification |
 
-**Validation:** 13 unit tests passed for the companion Python utilities. The runbooks distinguish recorded observations from reference procedures and synthetic examples. Documentation and demo code were prepared with AI assistance; the original academic application stays private.
+**Validation:** All 29 companion-utility tests passed on 6 December 2026 (13 earlier tests + 16 AD-review tests). The runbooks distinguish recorded observations from reference procedures and synthetic examples. Documentation and demo code were prepared with AI assistance; the original academic application stays private.
 
 ### [Linux Health Audit](https://github.com/Host455/linux-health-audit)
 
 Read-only Linux resource health checks and configurable thresholds for normalized load, memory availability and filesystem utilization. The tool supports synthetic JSON snapshots and local Linux collection and produces structured remediation-oriented reports.
 
-**Validation:** 12 automated tests passed; the [example report](https://github.com/Host455/linux-health-audit/blob/main/example_report.json) was generated from synthetic metrics. Live collection was smoke-tested in a separate validation environment. AI-assisted learning project, not a production monitoring deployment.
+**Validation:** 12 automated tests passed on 5 December 2026; the [example report](https://github.com/Host455/linux-health-audit/blob/main/example_report.json) was generated from synthetic metrics. Live collection was smoke-tested in a separate validation environment. AI-assisted learning project, not a production monitoring deployment.
 
 ### [Authentication Log Triage](https://github.com/Host455/auth-log-triage)
 
 Offline SOC learning tool for normalized Windows authentication and Linux SSH events. Sliding-window rules identify repeated failures, success following failures and multi-account failure patterns, with timezone and account-namespace validation.
 
-**Validation:** 16 automated tests passed. The [example report](https://github.com/Host455/auth-log-triage/blob/main/example_report.json) identifies three review-worthy patterns in 12 synthetic events. AI-assisted learning project; findings require analyst review and do not establish compromise.
+**Validation:** 16 automated tests passed on 5 December 2026. The [example report](https://github.com/Host455/auth-log-triage/blob/main/example_report.json) identifies three review-worthy patterns in 12 synthetic events. AI-assisted learning project; findings require analyst review and do not establish compromise.
 
 ### [CTF Challenge Generator — fork](https://github.com/Host455/CTF-generator)
 
@@ -39,7 +76,13 @@ Educational Streamlit CTF app forked from its [upstream project](https://github.
 
 [Day 1 — Kali, Git and Python setup](https://github.com/Host455/phase1-month1) · [Day 2 — Linux files and permissions reference exercise](https://github.com/Host455/day-2lab)
 
+<p align="center"><img src="profile-assets/divider.gif" width="100%" alt="" /></p>
+
 ## Technical focus
+
+<p align="center">
+  <img src="profile-assets/skills.png" width="100%" alt="Skill badges for Windows Server, Active Directory, Group Policy, DNS/DHCP, Linux, Bash, VMware, Docker, TCP/IP, VLAN, Wireshark, Splunk, Nmap, Python, SQL fundamentals and defensive automation learning." />
+</p>
 
 | Area | Skills & tools |
 | --- | --- |
@@ -49,6 +92,30 @@ Educational Streamlit CTF app forked from its [upstream project](https://github.
 | Virtualization & containers | VMware Workstation, Docker |
 | Security operations | Splunk, SIEM fundamentals, log analysis, Nmap, vulnerability assessment |
 | Scripting | Python, Bash, SQL fundamentals |
+
+<p align="center"><img src="profile-assets/divider.gif" width="100%" alt="" /></p>
+
+## GitHub activity
+
+<p align="center">
+  <img src="profile-assets/stats.png" width="100%" alt="Public activity snapshot taken 6 Dec 2026 before this redesign: 7 public repositories, 57 contributions, 2-day current streak, 2-day longest streak in the displayed calendar." />
+</p>
+
+### Animated contribution snake
+
+<p align="center">
+  <img src="profile-assets/snake.gif" width="100%" alt="An animated packet snake travels through Host455's recorded public contribution calendar: 7 December 2025 to 6 December 2026." />
+</p>
+
+### 3D contribution terrain
+
+<p align="center">
+  <img src="profile-assets/contributions-3d.png" width="100%" alt="Isometric 3D contribution tiles for the same 365-day calendar; raised tiles are active days and their heights are proportional to contribution counts." />
+</p>
+
+These are **dated visualizations of my public GitHub activity**, captured on 6 December 2026 before this redesign's commits: 57 contributions on 9 active days, a 2-day current streak and a 2-day longest streak in the displayed 365-day calendar. The animation is decorative and does not create contributions. Private contributions are excluded. Statistics are not live counters; see the [actual GitHub profile calendar](https://github.com/Host455#js-contribution-activity-description) for current activity, and [asset notes and source](profile-assets/README.md) for reproducibility.
+
+<p align="center"><img src="profile-assets/divider.gif" width="100%" alt="" /></p>
 
 ## Education & professional training
 
@@ -62,6 +129,11 @@ Educational Streamlit CTF app forked from its [upstream project](https://github.
 
 Open to junior System Administrator, Linux Administrator, IT Infrastructure Support, IT Support, NOC and SOC L1 opportunities in Kerala, India.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/jilsroy)
+<p align="center">
+  <strong>Build reliable systems. Investigate with evidence. Keep learning.</strong>
+  <br /><br />
+  <a href="https://www.linkedin.com/in/jilsroy">Connect with me on LinkedIn</a> ·
+  <a href="https://github.com/Host455?tab=repositories">Explore my public repositories</a>
+</p>
 
-All security learning and examples are limited to authorized lab environments.
+All security learning and examples are limited to authorized lab environments. The visual assets and portfolio improvements are AI-assisted; the project's individual notes explain what was tested and distinguish personal lab evidence from synthetic/reference material.
