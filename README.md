@@ -52,9 +52,10 @@ My public lab portfolio organizes training and academic work into reproducible c
 | [AD account lifecycle review](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/ad-account-audit.md) | Account activity and expiration review, normalized synthetic data, read-only Python reporting |
 | [Linux journal integrity investigation](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/linux-journal-triage.md) | Recorded lab observation, log triage, evidence handling, Python reporting |
 | [Network support runbook](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/network-support.md) | TCP/IP, DNS, DHCP, Wireshark, connectivity troubleshooting |
+| [DHCP scope and lease health check](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/dhcp-scope-audit.md) | IPv4 pool capacity, lease expiry, address conflict review, reservations and exclusions |
 | [Splunk SIEM & HIDS](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/soc-hids-lab.md) | SPL, suspicious login triage, SHA-256 file integrity verification |
 
-**Validation:** All 29 companion-utility tests passed on 6 December 2026 (13 earlier tests + 16 AD-review tests). The runbooks distinguish recorded observations from reference procedures and synthetic examples. Documentation and demo code were prepared with AI assistance; the original academic application stays private.
+**Validation:** All 29 companion-utility tests passed on 6 December 2026 (13 earlier tests + 16 AD-review tests). On 7 December 2026, all 49 tests passed, including 20 new DHCP scope and lease tests on fictional data. The infrastructure project card records the 6 December validation snapshot. The runbooks distinguish recorded observations from reference procedures and synthetic examples. Documentation and demo code were prepared with AI assistance; the original academic application stays private.
 
 ### [Linux Health Audit](https://github.com/Host455/linux-health-audit)
 
