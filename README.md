@@ -1,41 +1,37 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/portfolio/hero-still.png">
-    <img src="profile-assets/portfolio/hero.gif" width="100%" alt="Jils Roy, Host455. IT infrastructure and security operations. Animated server racks and network paths.">
-  </picture>
+  <a href="https://github.com/Host455/it-infrastructure-labs/tree/main/ipv4-route-selection">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/failover/failover-still.png">
+      <img src="profile-assets/failover/Host455-IPv4-Failover.gif" width="100%" alt="Jils Roy · Host455 · Infrastructure and security. Open the IPv4 lab to see how traffic to 198.51.100.200 switches from edge A to edge B.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
   <a href="#featured-projects">Projects</a> ·
+  <a href="#what-happens-when-a-link-fails">Failover demo</a> ·
   <a href="#technical-focus">Technical focus</a> ·
   <a href="#github-activity">GitHub activity</a> ·
   <a href="https://www.linkedin.com/in/jilsroy">LinkedIn</a>
 </p>
 
-I'm Jils, a **B.Sc. Cyber Forensics Science graduate** with a **three-month technical internship at SMEClabs, Kochi**. My public labs work through Windows Server, Linux and network incidents from the first symptom to a testable diagnosis. I'm open to junior systems, IT support, NOC and SOC L1 roles in Kerala.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/portfolio/terminal-still.png">
-    <img src="profile-assets/portfolio/terminal.gif" width="100%" alt="Lab terminal. Cyber Forensics graduate. Focus on Windows Server, Linux and networking. Labs in infrastructure, NOC and SOC.">
-  </picture>
-</p>
+I'm Jils, a **Cyber Forensics Science graduate** in Kerala. During a three-month internship at SMEClabs in Kochi, I practised Windows Server and Active Directory administration. My labs explore how to diagnose network outages, Linux resource limits and unusual sign-ins. I'm open to junior systems, IT support, NOC and SOC L1 roles.
 
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md"><img src="profile-assets/portfolio/project-windows.png" width="395" alt="Windows and Active Directory labs. Domain join, DNS and Group Policy."></a>
-  <a href="https://github.com/Host455/linux-health-audit"><img src="profile-assets/portfolio/project-linux.png" width="395" alt="Linux Health Audit. Memory, storage and inode pressure."></a>
-  <a href="https://github.com/Host455/it-infrastructure-labs/tree/main/ipv4-route-selection"><img src="profile-assets/portfolio/project-route.png" width="395" alt="IPv4 route failover. Route selection and standby paths."></a>
-  <a href="https://github.com/Host455/auth-log-triage"><img src="profile-assets/portfolio/project-soc.png" width="395" alt="Authentication Log Triage. Windows and SSH sign-in analysis."></a>
+  <a href="https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/failover/windows.png"><img src="profile-assets/failover/windows.gif" width="385" alt="Windows and Active Directory. Check DNS, domain joins and Group Policy."></picture></a>
+  <a href="https://github.com/Host455/linux-health-audit#20-minute-inode-pressure-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/failover/linux.png"><img src="profile-assets/failover/linux.gif" width="385" alt="Linux Health Audit. Compare disk and inode usage."></picture></a>
+  <a href="https://github.com/Host455/it-infrastructure-labs/tree/main/ipv4-route-selection"><picture><source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/failover/route.png"><img src="profile-assets/failover/route.gif" width="385" alt="IPv4 route failover. Compare the primary and backup paths."></picture></a>
+  <a href="https://github.com/Host455/auth-log-triage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/failover/soc.png"><img src="profile-assets/failover/soc.gif" width="385" alt="Auth Log Triage. Review Windows and SSH sign-ins."></picture></a>
 </p>
 
-| Open a lab | What to inspect |
+| Lab | Question to investigate |
 | --- | --- |
-| [Windows and Active Directory](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md) | Check the DNS settings behind a failed domain join and review the Group Policy validation steps. |
-| [Linux inode pressure](https://github.com/Host455/linux-health-audit#20-minute-inode-pressure-lab) | Reproduce a critical file-creation limit with only 12% of storage bytes in use. |
-| [IPv4 route selection and failover](https://github.com/Host455/it-infrastructure-labs/tree/main/ipv4-route-selection) | Simulate a link outage, then check which destination needs a backup default route. |
-| [Authentication log triage](https://github.com/Host455/auth-log-triage/blob/main/example_report.json) | Read three review-worthy signals from a fictional Windows and SSH sign-in timeline. |
+| [Active Directory](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md) | Why can a client reach the network but fail to find its domain controller? |
+| [Linux storage](https://github.com/Host455/linux-health-audit#20-minute-inode-pressure-lab) | How can a filesystem using 12% of its bytes run short of inodes? |
+| [IPv4 failover](https://github.com/Host455/it-infrastructure-labs/tree/main/ipv4-route-selection) | Which destinations still have a route when the primary interface goes down? |
+| [Authentication logs](https://github.com/Host455/auth-log-triage/blob/main/example_report.json) | Which successful sign-in deserves a closer look after repeated failures? |
 
 [Browse the complete IT Infrastructure & Security Operations Labs collection](https://github.com/Host455/it-infrastructure-labs#start-here) for DHCP, VLAN drift, TLS, SMB access, SQLite recovery, service desk triage and Splunk case studies.
 
@@ -46,7 +42,33 @@ I'm Jils, a **B.Sc. Cyber Forensics Science graduate** with a **three-month tech
   </picture>
 </p>
 
+## What happens when a link fails?
+
+The banner follows one destination in a simulated network. The [sample routing table](https://github.com/Host455/it-infrastructure-labs/blob/main/ipv4-route-selection/sample_routes.json) has two equal-length routes to `198.51.100.200` and a single default route. **If edge A goes offline, can all three destinations still be reached through edge B?**
+
+<details>
+<summary>Reveal the three route decisions</summary>
+
+| Destination | Both interfaces up | Edge A offline |
+| --- | --- | --- |
+| `198.51.100.200` | A · /25 · metric 100 | B · /25 · metric 200 |
+| `198.51.100.40` | B · /24 · metric 10 | B · /24 · metric 10 |
+| `203.0.113.200` | A · default | No matching route |
+
+Only the first destination changes paths. The lab prefers the most specific available prefix, then compares metrics for equal prefixes. The third destination loses its only default route. A backup for one subnet does not cover every destination.
+
+[Run the offline exercise](https://github.com/Host455/it-infrastructure-labs/tree/main/ipv4-route-selection#quick-start) · [Inspect the example report](https://github.com/Host455/it-infrastructure-labs/blob/main/ipv4-route-selection/example_failover.json)
+
+</details>
+
 ## Technical focus
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/portfolio/terminal-still.png">
+    <img src="profile-assets/portfolio/terminal.gif" width="100%" alt="Lab terminal. Cyber Forensics graduate. Focus on Windows Server, Linux and networking. Labs in infrastructure, NOC and SOC.">
+  </picture>
+</p>
 
 <p align="center">
   <img src="profile-assets/portfolio/skills.png" width="100%" alt="Lab skills include Windows Server, Active Directory, DNS/DHCP, Linux/Bash, VMware/Docker, Python/SQL, TCP/IP/VLANs, Wireshark and Splunk/SIEM.">
@@ -62,7 +84,7 @@ I'm Jils, a **B.Sc. Cyber Forensics Science graduate** with a **three-month tech
   <img src="profile-assets/portfolio/activity-stats.png" width="100%" alt="Public calendar snapshot. 83 contributions, 18 active days, an 11-day streak at capture and a longest streak of 11 days.">
 </p>
 
-The visualizations use the **14 Dec 2025–15 Dec 2026** public calendar captured before this update. Streaks count consecutive active UTC dates within that window. [View the current contribution calendar](https://github.com/Host455#js-contribution-activity-description).
+The visualizations use the **14 Dec 2025–15 Dec 2026** public calendar captured on 15 Dec 2026. Streaks count consecutive active UTC dates within that window. [View the current contribution calendar](https://github.com/Host455#js-contribution-activity-description).
 
 <p align="center">
   <picture>
@@ -75,7 +97,7 @@ The visualizations use the **14 Dec 2025–15 Dec 2026** public calendar capture
   <img src="profile-assets/portfolio/activity-terrain.png" width="100%" alt="3D contribution terrain for the same calendar. Taller bars indicate more contributions on that UTC date.">
 </p>
 
-[Artwork source and activity data](profile-assets/portfolio/README.md) · [First profile design](profile-assets/README.md)
+[Banner and card source](https://github.com/Host455/Host455/tree/main/profile-assets/failover) · [Previous artwork and activity data](profile-assets/portfolio/README.md) · [First profile design](profile-assets/README.md)
 
 <p align="center">
   <picture>
