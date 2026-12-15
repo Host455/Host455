@@ -1,146 +1,97 @@
 <p align="center">
-  <img src="profile-assets/banner.gif" width="100%" alt="Jils Roy — systems, networks and security. Cyber Forensics graduate. Original animated server and network illustration." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/portfolio/hero-still.png">
+    <img src="profile-assets/portfolio/hero.gif" width="100%" alt="Jils Roy, Host455. IT infrastructure and security operations. Animated server racks and network paths.">
+  </picture>
 </p>
-<p align="center">
-  <img src="profile-assets/typing.gif" width="100%" alt="Learning Windows Server and Active Directory, building Linux and network support labs, and exploring SOC and defensive AI automation." />
-</p>
+
 <p align="center">
   <a href="#featured-projects">Projects</a> ·
-  <a href="#technical-focus">Technology stack</a> ·
+  <a href="#technical-focus">Technical focus</a> ·
   <a href="#github-activity">GitHub activity</a> ·
   <a href="https://www.linkedin.com/in/jilsroy">LinkedIn</a>
 </p>
 
-## About me — operations terminal
+I'm Jils, a **B.Sc. Cyber Forensics Science graduate** with a **three-month technical internship at SMEClabs, Kochi**. My public labs work through Windows Server, Linux and network incidents from the first symptom to a testable diagnosis. I'm open to junior systems, IT support, NOC and SOC L1 roles in Kerala.
 
-```text
-jils@lab:~$ whoami
-  Cyber Forensics graduate • SMEClabs technical intern (3 months)
-
-jils@lab:~$ focus
-  Windows Server / Active Directory / Linux / Networking / SOC
-
-jils@lab:~$ mission
-  Learn by building, troubleshoot with evidence, automate responsibly.
-
-jils@lab:~$ availability
-  Open to entry-level IT infrastructure & security roles in Kerala.
-```
-
-I am building my career in IT infrastructure and security, with a **B.Sc. in Cyber Forensics Science** and three months of technical internship experience at SMEClabs, Kochi. I enjoy troubleshooting servers, networks and security events in hands-on lab environments.
-
-<p align="center"><img src="profile-assets/divider.gif" width="100%" alt="" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/portfolio/terminal-still.png">
+    <img src="profile-assets/portfolio/terminal.gif" width="100%" alt="Lab terminal. Cyber Forensics graduate. Focus on Windows Server, Linux and networking. Labs in infrastructure, NOC and SOC.">
+  </picture>
+</p>
 
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/Host455/it-infrastructure-labs"><img src="profile-assets/project-infrastructure.png" width="380" alt="IT Infrastructure Labs: Windows, AD, Linux and networking; 29 tests passed." /></a>
-  <a href="https://github.com/Host455/linux-health-audit"><img src="profile-assets/project-linux-health.png" width="380" alt="Linux Health Audit: resource monitoring; 12 tests passed." /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Host455/auth-log-triage"><img src="profile-assets/project-auth-triage.png" width="380" alt="Authentication Log Triage: SOC and log analysis; 16 tests passed." /></a>
-  <a href="https://github.com/Host455/CTF-generator"><img src="profile-assets/project-ctf.png" width="380" alt="CTF Generator educational fork, with upstream attribution; 3 tests passed." /></a>
+  <a href="https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md"><img src="profile-assets/portfolio/project-windows.png" width="395" alt="Windows and Active Directory labs. Domain join, DNS and Group Policy."></a>
+  <a href="https://github.com/Host455/linux-health-audit"><img src="profile-assets/portfolio/project-linux.png" width="395" alt="Linux Health Audit. Memory, storage and inode pressure."></a>
+  <a href="https://github.com/Host455/it-infrastructure-labs/tree/main/ipv4-route-selection"><img src="profile-assets/portfolio/project-route.png" width="395" alt="IPv4 route failover. Route selection and standby paths."></a>
+  <a href="https://github.com/Host455/auth-log-triage"><img src="profile-assets/portfolio/project-soc.png" width="395" alt="Authentication Log Triage. Windows and SSH sign-in analysis."></a>
 </p>
 
-### [IT Infrastructure & Security Operations Labs](https://github.com/Host455/it-infrastructure-labs)
-
-My public lab portfolio organizes training and academic work into reproducible case studies with safe sample data and tested defensive Python utilities.
-
-| Case study | Skills demonstrated |
+| Open a lab | What to inspect |
 | --- | --- |
-| [Windows Server & Active Directory](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md) | AD DS, users/groups, GPO, DNS, domain join troubleshooting |
-| [AD account lifecycle review](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/ad-account-audit.md) | Account activity and expiration review, normalized synthetic data, read-only Python reporting |
-| [Linux journal integrity investigation](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/linux-journal-triage.md) | Recorded lab observation, log triage, evidence handling, Python reporting |
-| [Network support runbook](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/network-support.md) | TCP/IP, DNS, DHCP, Wireshark, connectivity troubleshooting |
-| [DHCP scope and lease health check](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/dhcp-scope-audit.md) | IPv4 pool capacity, lease expiry, address conflict review, reservations and exclusions |
-| [Switch port and VLAN drift audit](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/switch-port-audit.md) | Access/trunk configuration and VLAN baseline comparison |
-| [HTTP liveness and readiness troubleshooting](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/service-health-lab.md) | Local HTTP service probes, simulated dependency recovery, exit codes and Docker healthcheck concepts |
-| [Service desk incident triage & first-response SLA](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/service-desk-triage.md) | Impact and urgency, response deadlines, ticket lifecycle and escalation reasoning |
-| [TLS certificate trust, identity & renewal triage](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/tls-certificate-audit.md) | OpenSSL path and server-purpose verification, SAN/DNS mismatch, renewal and expiry |
-| [SQLite backup and restore validation](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/sqlite-restore-drill.md) | WAL-aware snapshots, isolated restores, database integrity and recovery checkpoint checks |
-| [SMB share and NTFS access review](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/smb-access-review.md) | Effective read/write decisions, group grants and least-privilege troubleshooting |
-| [Splunk SIEM & HIDS](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/soc-hids-lab.md) | SPL, suspicious login triage, SHA-256 file integrity verification |
+| [Windows and Active Directory](https://github.com/Host455/it-infrastructure-labs/blob/main/docs/windows-ad-lab.md) | Check the DNS settings behind a failed domain join and review the Group Policy validation steps. |
+| [Linux inode pressure](https://github.com/Host455/linux-health-audit#20-minute-inode-pressure-lab) | Reproduce a critical file-creation limit with only 12% of storage bytes in use. |
+| [IPv4 route selection and failover](https://github.com/Host455/it-infrastructure-labs/tree/main/ipv4-route-selection) | Simulate a link outage, then check which destination needs a backup default route. |
+| [Authentication log triage](https://github.com/Host455/auth-log-triage/blob/main/example_report.json) | Read three review-worthy signals from a fictional Windows and SSH sign-in timeline. |
 
-**Validation:** All 29 companion-utility tests passed on 6 December 2026 (13 earlier tests + 16 AD-review tests). On 7 December 2026, all 49 tests passed, including 20 new DHCP scope and lease tests on fictional data. On 8 December 2026, all 74 tests passed, including 25 switch-port and VLAN review tests. On 9 December 2026, all 95 tests passed (21 new service-health tests); live loopback HTTP demonstrated readiness recovery without a server restart. The optional Docker exercise was documented but not run in that validation environment. On 10 December 2026, all 119 tests passed (24 new service-desk triage tests); the offline response-queue simulator was validated with fictional tickets and is not a claim of commercial ITSM experience. On 11 December 2026, all 150 tests passed (31 new TLS certificate tests); seven offline OpenSSL scenarios were verified with fictional public certificates at fixed times. No keys or live endpoint data were used in the published lab. The infrastructure project card records the 6 December validation snapshot. The runbooks distinguish recorded observations from reference procedures and synthetic examples. Documentation and demo code were prepared with AI assistance; the original academic application stays private.
+[Browse the complete IT Infrastructure & Security Operations Labs collection](https://github.com/Host455/it-infrastructure-labs#start-here) for DHCP, VLAN drift, TLS, SMB access, SQLite recovery, service desk triage and Splunk case studies.
 
-### [Linux Health Audit](https://github.com/Host455/linux-health-audit)
-
-Read-only Linux resource health checks and configurable thresholds for normalized load, memory availability and filesystem utilization. The tool supports synthetic JSON snapshots and local Linux collection and produces structured remediation-oriented reports.
-
-**Validation:** 12 automated tests passed on 5 December 2026; the [example report](https://github.com/Host455/linux-health-audit/blob/main/example_report.json) was generated from synthetic metrics. Live collection was smoke-tested in a separate validation environment. AI-assisted learning project, not a production monitoring deployment.
-
-### [Authentication Log Triage](https://github.com/Host455/auth-log-triage)
-
-Offline SOC learning tool for normalized Windows authentication and Linux SSH events. Sliding-window rules identify repeated failures, success following failures and multi-account failure patterns, with timezone and account-namespace validation.
-
-**Validation:** 16 automated tests passed on 5 December 2026. The [example report](https://github.com/Host455/auth-log-triage/blob/main/example_report.json) identifies three review-worthy patterns in 12 synthetic events. AI-assisted learning project; findings require analyst review and do not establish compromise.
-
-### [CTF Challenge Generator — fork](https://github.com/Host455/CTF-generator)
-
-Educational Streamlit CTF app forked from its [upstream project](https://github.com/chithrasagadevan2008-lgtm/CTF-generator). My verified contribution includes its development-container setup; the fork now has corrected setup documentation, safer defaults, dynamic challenge-count handling, and three challenge-data tests. Original authorship remains credited upstream.
-
-### Learning archive
-
-[Day 1 — Kali, Git and Python setup](https://github.com/Host455/phase1-month1) · [Day 2 — Linux files and permissions reference exercise](https://github.com/Host455/day-2lab)
-
-<p align="center"><img src="profile-assets/divider.gif" width="100%" alt="" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/portfolio/divider-still.png">
+    <img src="profile-assets/portfolio/divider.gif" width="100%" alt="">
+  </picture>
+</p>
 
 ## Technical focus
 
 <p align="center">
-  <img src="profile-assets/skills.png" width="100%" alt="Skill badges for Windows Server, Active Directory, Group Policy, DNS/DHCP, Linux, Bash, VMware, Docker, TCP/IP, VLAN, Wireshark, Splunk, Nmap, Python, SQL fundamentals and defensive automation learning." />
+  <img src="profile-assets/portfolio/skills.png" width="100%" alt="Lab skills include Windows Server, Active Directory, DNS/DHCP, Linux/Bash, VMware/Docker, Python/SQL, TCP/IP/VLANs, Wireshark and Splunk/SIEM.">
 </p>
 
-| Area | Skills & tools |
-| --- | --- |
-| Windows infrastructure | Windows Server, Active Directory (AD DS), user/group management, GPO, DNS, DHCP |
-| Linux administration | Linux CLI, permissions, services, logs, SSH, troubleshooting |
-| Networking | TCP/IP, subnetting, VLANs, routing and switching, Wireshark |
-| Virtualization & containers | VMware Workstation, Docker |
-| Security operations | Splunk, SIEM fundamentals, log analysis, Nmap, vulnerability assessment |
-| Scripting | Python, Bash, SQL fundamentals |
-
-<p align="center"><img src="profile-assets/divider.gif" width="100%" alt="" /></p>
+- **Systems:** AD DS, users and groups, Group Policy, DNS, Linux permissions, services and logs.
+- **Networking:** TCP/IP, subnetting, DHCP, VLANs, routing, switching and Wireshark.
+- **Operations:** VMware Workstation, Docker, Splunk, log analysis, Python, Bash and SQL fundamentals.
 
 ## GitHub activity
 
 <p align="center">
-  <img src="profile-assets/stats.png" width="100%" alt="Public activity snapshot taken 6 Dec 2026 before this redesign: 7 public repositories, 57 contributions, 2-day current streak, 2-day longest streak in the displayed calendar." />
+  <img src="profile-assets/portfolio/activity-stats.png" width="100%" alt="Public calendar snapshot. 83 contributions, 18 active days, an 11-day streak at capture and a longest streak of 11 days.">
 </p>
 
-### Animated contribution snake
+The visualizations use the **14 Dec 2025–15 Dec 2026** public calendar captured before this update. Streaks count consecutive active UTC dates within that window. [View the current contribution calendar](https://github.com/Host455#js-contribution-activity-description).
 
 <p align="center">
-  <img src="profile-assets/snake.gif" width="100%" alt="An animated packet snake travels through Host455's recorded public contribution calendar: 7 December 2025 to 6 December 2026." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/portfolio/activity-snake-still.png">
+    <img src="profile-assets/portfolio/activity-snake.gif" width="100%" alt="A contribution snake traverses the recorded public calendar. The tiles underneath it remain fixed.">
+  </picture>
 </p>
-
-### 3D contribution terrain
 
 <p align="center">
-  <img src="profile-assets/contributions-3d.png" width="100%" alt="Isometric 3D contribution tiles for the same 365-day calendar; raised tiles are active days and their heights are proportional to contribution counts." />
+  <img src="profile-assets/portfolio/activity-terrain.png" width="100%" alt="3D contribution terrain for the same calendar. Taller bars indicate more contributions on that UTC date.">
 </p>
 
-These are **dated visualizations of my public GitHub activity**, captured on 6 December 2026 before this redesign's commits: 57 contributions on 9 active days, a 2-day current streak and a 2-day longest streak in the displayed 365-day calendar. The animation is decorative and does not create contributions. Private contributions are excluded. Statistics are not live counters; see the [actual GitHub profile calendar](https://github.com/Host455#js-contribution-activity-description) for current activity, and [asset notes and source](profile-assets/README.md) for reproducibility.
-
-<p align="center"><img src="profile-assets/divider.gif" width="100%" alt="" /></p>
-
-## Education & professional training
-
-- **B.Sc. Cyber Forensics Science** — Mahatma Gandhi University (2022–2025)
-- **Cybersecurity & System Administration internship** — SMEClabs, Kochi (3 months)
-- **SMEClabs technical training:** RHCSA, AZ-800/AZ-801, CCNA, CCNP, CompTIA A+ and Network+, and CompTIA Cyber Security Analyst.
-
-*Training credentials are institute-issued course-completion certificates; official vendor-exam certifications are not claimed.*
-
-## Career interests
-
-Open to junior System Administrator, Linux Administrator, IT Infrastructure Support, IT Support, NOC and SOC L1 opportunities in Kerala, India.
+[Artwork source and activity data](profile-assets/portfolio/README.md) · [First profile design](profile-assets/README.md)
 
 <p align="center">
-  <strong>Build reliable systems. Investigate with evidence. Keep learning.</strong>
-  <br /><br />
-  <a href="https://www.linkedin.com/in/jilsroy">Connect with me on LinkedIn</a> ·
-  <a href="https://github.com/Host455?tab=repositories">Explore my public repositories</a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="profile-assets/portfolio/divider-still.png">
+    <img src="profile-assets/portfolio/divider.gif" width="100%" alt="">
+  </picture>
 </p>
 
-All security learning and examples are limited to authorized lab environments. The visual assets and portfolio improvements are AI-assisted; the project's individual notes explain what was tested and distinguish personal lab evidence from synthetic/reference material.
+## Training and earlier work
+
+- **B.Sc. Cyber Forensics Science**, Mahatma Gandhi University (2022–2025).
+- **Cybersecurity & System Administration internship**, SMEClabs, Kochi (three months).
+- **SMEClabs course completion** in RHCSA, AZ-800/AZ-801, CCNA, CCNP, CompTIA A+, Network+ and Cyber Security Analyst.
+- **[CTF Challenge Generator](https://github.com/Host455/CTF-generator)**. Educational fork with development-container setup. [Upstream project and original authorship](https://github.com/chithrasagadevan2008-lgtm/CTF-generator).
+- **Learning archive.** [Kali, Git and Python setup](https://github.com/Host455/phase1-month1) · [Linux files and permissions](https://github.com/Host455/day-2lab).
+
+The public artwork and lab tooling were prepared with AI assistance. Individual lab guides document synthetic examples, test results and independently recorded observations.
+
+[LinkedIn](https://www.linkedin.com/in/jilsroy) · [Public repositories](https://github.com/Host455?tab=repositories)
